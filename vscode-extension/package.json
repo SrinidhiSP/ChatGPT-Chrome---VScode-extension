@@ -1,0 +1,25 @@
+{
+  "name": "bridge-vscode",
+  "displayName": "ChatGPT Bridge Client",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onCommand:bridge.ask"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "bridge.ask",
+        "title": "Ask ChatGPT via Bridge"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.6",
+    "@types/vscode": "^1.108.1",
+    "typescript": "^5.9.3"
+  }
+}
